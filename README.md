@@ -46,17 +46,16 @@ The app targets SDK 35 and supports min SDK 24.
 
 ## TMDB Configuration
 
-TMDB credentials are read from `local.properties` and exposed through generated `BuildConfig` fields. Do not commit real credentials.
+TMDB credentials are read from `local.properties` and exposed through generated `BuildConfig` fields. 
 
 Add these values to `local.properties`:
 
 ```properties
 TMDB_BASE_URL=https://api.themoviedb.org/3/
 TMDB_API_KEY=your_api_key
-TMDB_BEARER_TOKEN=your_bearer_token
 ```
 
-Either `TMDB_API_KEY` or `TMDB_BEARER_TOKEN` must be present. If configuration is missing, the app shows a readable configuration error instead of crashing.
+Either `TMDB_API_KEY` must be present. If configuration is missing, the app shows a readable configuration error instead of crashing.
 
 ## Build
 
